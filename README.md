@@ -1,26 +1,18 @@
-# EE471 – Modern Software Development | Week 10 In-Class Exercise
+# EE471 Week 10 - HuggingFace Transformers
 
-**Izmir Institute of Technology – EE471**  
-**Date:** 07/05/2026
+This repository contains the implementation of EE471 Modern Software Development Week 10 In-Class Exercise.
 
----
+The project includes two main parts:
 
-## 📌 Overview
+- Task 1: Standalone HuggingFace Transformers demo script
+- Task 2: Object-oriented HuggingFace demo with Gradio interface
 
-This repository contains the implementation for Week 10 In-Class Exercise using HuggingFace Transformers pipelines.
+## Project Structure
 
-Reference: [HuggingFace LLM Course – Chapter 1, Section 3](https://huggingface.co/learn/llm-course/chapter1/3?fw=pt)
-
----
-
-## 📁 Project Structure
-
-```
+```text
 ee471-week10/
-├── task1.py           # Task 1 – All pipeline demos (standalone scripts)
-├── requirements.txt   # Python dependencies
-└── README.md          # This file
-```
-
----
-
+├── task1.py
+├── task2_app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
